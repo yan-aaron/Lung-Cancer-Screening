@@ -1,0 +1,169 @@
+learning_rate,batch_size,num_epochs,regularization_lambda,loss,AUC,status,stdout_tail
+0.001,64,10,0.0001,0.108423,0.7708479244969666,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.0001, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223854
+epoch 10/10  loss=0.108423
+Evaluating model
+{'train_auc': np.float64(0.7499252966922088), 'val_auc': np.float64(0.7708479244969666)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708479244969666
+Done"
+0.001,64,10,3e-06,0.108295,0.7708939871404842,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=3e-06, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223826
+epoch 10/10  loss=0.108295
+Evaluating model
+{'train_auc': np.float64(0.7499678713968373), 'val_auc': np.float64(0.7708939871404842)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708939871404842
+Done"
+0.001,64,10,0.001,0.109607,0.7707176350166678,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.001, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.224279
+epoch 10/10  loss=0.109607
+Evaluating model
+{'train_auc': np.float64(0.7497939929897964), 'val_auc': np.float64(0.7707176350166678)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7707176350166678
+Done"
+0.001,64,10,3e-07,0.108292,0.7708042383783041,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=3e-07, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223675
+epoch 10/10  loss=0.108292
+Evaluating model
+{'train_auc': np.float64(0.7498761333470685), 'val_auc': np.float64(0.7708042383783041)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708042383783041
+Done"
+0.001,64,10,0.05,0.148357,0.7666460887573319,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.05, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.240733
+epoch 10/10  loss=0.148357
+Evaluating model
+{'train_auc': np.float64(0.7457455966993405), 'val_auc': np.float64(0.7666460887573319)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7666460887573319
+Done"
+0.001,64,10,0,0.108292,0.7708547744803728,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.0, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223773
+epoch 10/10  loss=0.108292
+Evaluating model
+{'train_auc': np.float64(0.7499185516824225), 'val_auc': np.float64(0.7708547744803728)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708547744803728
+Done"
+0.001,64,10,0.003,0.112138,0.7705630910032877,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.003, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.224994
+epoch 10/10  loss=0.112138
+Evaluating model
+{'train_auc': np.float64(0.7496504290910243), 'val_auc': np.float64(0.7705630910032877)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7705630910032877
+Done"
+0.001,64,10,0.01,0.120131,0.7700459172561147,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.01, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.227333
+epoch 10/10  loss=0.120131
+Evaluating model
+{'train_auc': np.float64(0.7491427360925114), 'val_auc': np.float64(0.7700459172561147)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7700459172561147
+Done"
+0.001,64,10,1e-05,0.108303,0.7708057062318913,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=1e-05, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223815
+epoch 10/10  loss=0.108303
+Evaluating model
+{'train_auc': np.float64(0.749872257924779), 'val_auc': np.float64(0.7708057062318913)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708057062318913
+Done"
+0.001,64,10,3e-05,0.108334,0.7708633719085256,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=3e-05, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223836
+epoch 10/10  loss=0.108334
+Evaluating model
+{'train_auc': np.float64(0.7499205041852554), 'val_auc': np.float64(0.7708633719085256)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708633719085256
+Done"
+0.001,64,10,0.0003,0.108686,0.7708465964389593,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.0003, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223948
+epoch 10/10  loss=0.108686
+Evaluating model
+{'train_auc': np.float64(0.7499050954724229), 'val_auc': np.float64(0.7708465964389593)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708465964389593
+Done"
+0.001,64,10,1e-06,0.108292,0.7708992993725137,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=1e-06, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223830
+epoch 10/10  loss=0.108292
+Evaluating model
+{'train_auc': np.float64(0.7499684419333793), 'val_auc': np.float64(0.7708992993725137)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708992993725137
+Done"
+0.001,64,10,0.1,0.162945,0.7635113825754876,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=0.1, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.256032
+epoch 10/10  loss=0.162945
+Evaluating model
+{'train_auc': np.float64(0.7425897731324833), 'val_auc': np.float64(0.7635113825754876)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7635113825754876
+Done"
+0.001,64,10,1e-07,0.108298,0.7708787494222948,ok,"Namespace(plco_data_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv', learning_rate=0.001, regularization_lambda=1e-07, batch_size=64, num_epochs=10, results_path='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json', output_dir=None, project_root='/Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1', entrypoint='main.py')
+Loading data from /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/lung_prsn.csv
+Data split: 100000 train, 25000 val, 29887 test samples
+Initializing vectorizer and extracting features
+Training model
+epoch 1/10  loss=0.223862
+epoch 10/10  loss=0.108298
+Evaluating model
+{'train_auc': np.float64(0.7499361453389013), 'val_auc': np.float64(0.7708787494222948)}
+Saving results to /Users/aaronyan/Desktop/cph100a/coding/CPH100_25_release/project1/proj1_data/hyper_tune.json
+Validation AUC: 0.7708787494222948
+Done"
